@@ -82,7 +82,7 @@ public class WorldSettings {
     public boolean showHud = true;
 
     public long totalTicksPassed = 0;
-    public int simulationSpeed = 1;
+    public int simulationSpeed = 5;
 
     // --- ДИНАМИЧЕСКИЕ НАСТРОЙКИ СРЕДЫ ---
     /** Максимальная ёмкость минералов почвы (базовая, до множителя горизонта). */
